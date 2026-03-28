@@ -1,0 +1,28 @@
+# System files
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+
+# Environment & secrets — NEVER commit these
+.env
+.env.*
+*.env
+.env.local
+.env.production
+*.token
+secrets.*
+config.local.*
+credentials.*
+*_token*
+*.key
+*.pem
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+~*
